@@ -75,7 +75,7 @@ AWS Console
 
 
 5️⃣ Buckets and Objects
-🪣 Buckets
+ Buckets
 Buckets are containers for objects
 Bucket names must be:
 Globally unique
